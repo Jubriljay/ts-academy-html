@@ -1,0 +1,29 @@
+<ol type= "I">
+    <li>Gaming Chair</li>
+    <li>Gaming Headset
+        <ul>
+            <li>Havit product</li>
+            <li>HyperX product</li>
+        </ul>
+    </li>
+    <li>Gaming Mouse</li>
+    <li>Gaming Keyboard</li>
+</ol>
+
+<ul>
+    <li>gaming training ground</li>
+    <li>in game aim shooting training</li>
+    <li>game strategy and tactics</li>
+</ul>
+<dl>
+    <dt>Gaming Chair</dt>
+    <dd>A comfortable chair designed for long gaming sessions.</dd>
+    <dt>Gaming Headset</dt>
+    <dd>A high-quality headset for immersive gaming audio.</dd>
+    <dt>Gaming Mouse</dt>
+    <dd>A precision mouse with customizable buttons for gaming.</dd>
+    <dt>Gaming Keyboard</dt>
+    <dd>A mechanical keyboard with responsive keys for fast gameplay.</dd>
+</dl>
+
+<a href="https://developer.mozilla.org" target="_blank" rel="noopener noreferrer">Visit MDN Web Docs</a>
