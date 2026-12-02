@@ -1,56 +1,121 @@
 <!DOCTYPE html>
-<html>
-    <head>
-        <title>School Time Table</title>
-    </head>
-    <body>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secondary School Class Timetable</title>
+</head>
+<body>
+    <main>
+        <h2 align="center"><strong>SECONDARY SCHOOL WEEKLY CLASS TIMETABLE (SS 2)</strong></h2>
 
-        <center>
-            <h2>BRON PRIVATE SECONDARY SCHOOL</h2>
-            <h3>TIME TABLE FOR SS3</h3>
-
-            <table border="2" cellpadding="10" cellspacing="0" width="90%">
+        <table border="1" align="center" cellpadding="10" cellspacing="2">
+            <caption><strong>ACADEMIC TERM TIMETABLE</strong></caption>
+            <thead>
                 <tr>
-                    <th scope="col">DAY / TIME</th>
-                    <th scope="col">8:00 - 9:00</th>
-                    <th scope="col">9:00 - 10:00</th>
-                    <th scope="col">10:00 - 11:00</th>
-                    <th scope="col">11:00 - 12:00</th>
+                    <th scope="col"><strong>DAY / TIME</strong></th>
+                    <th scope="col"><strong>8:00 - 8:40</strong></th>
+                    <th scope="col"><strong>8:40 - 9:20</strong></th>
+                    <th scope="col"><strong>9:20 - 10:00</strong></th>
+                    <th scope="col"><strong>10:00 - 10:30</strong></th>
+                    <th scope="col"><strong>10:30 - 11:10</strong></th>
+                    <th scope="col"><strong>11:10 - 11:50</strong></th>
+                    <th scope="col"><strong>11:50 - 12:30</strong></th>
+                    <th scope="col"><strong>12:30 - 1:10</strong></th>
                 </tr>
-
+            </thead>
+            <tbody align="center">
                 <tr>
-                    <td><b>MONDAY</b></td>
-                    <td rowspan="2">Mathematics</td>
-                    <td></td>>English</td>
-                    <td><b>BREAK</b></td>
+                    <th scope="row"><strong>MONDAY</strong></th>
+                    <td><strong>Mathematics</strong></td>
+                    <td><strong>English Language</strong></td>
+                    <td><strong>Physics</strong></td>
+                    <td rowspan="5"><strong>S<br>H<br>O<br>R<br>T<br><br>B<br>R<br>E<br>A<br>K</strong></td>
+                    <td><strong>Chemistry</strong></td>
+                    <td><strong>Biology</strong></td>
+                    <td><strong>Civic Education</strong></td>
+                    <td><strong>Computer Studies</strong></td>
                 </tr>
-
                 <tr>
-                    <td><b>TUESDAY</b></td>
-                    <td>English</td>
-                    <td>Mathematics</td>
-                    <td>Economics</td>
-                    <td><b>BREAK</b></td>
+                    <th scope="row"><strong>TUESDAY</strong></th>
+                    <td><strong>English Language</strong></td>
+                    <td><strong>Mathematics</strong></td>
+                    <td><strong>Economics</strong></td>
+                    <td><strong>Geography</strong></td>
+                    <td><strong>Physics</strong></td>
+                    <td><strong>Further Maths</strong></td>
+                    <td><strong>Literature</strong></td>
                 </tr>
-
                 <tr>
-                    <td></td><b>WEDNESDAY</b></td>
-                    <td>Chemistry</td>
-                    <td colspan="2">Biology</td>
-                    <td>Mathematics</td>
-                    <td><b>BREAK</b></td>
+                    <th scope="row"><strong>WEDNESDAY</strong></th>
+                    <td><strong>Biology</strong></td>
+                    <td><strong>Chemistry</strong></td>
+                    <td><strong>Mathematics</strong></td>
+                    <td><strong>English Language</strong></td>
+                    <td><strong>Civic Education</strong></td>
+                    <td><strong>Agricultural Science</strong></td>
+                    <td><strong>Sports / Clubs</strong></td>
                 </tr>
-
                 <tr>
-                    <td><b>THURSDAY</b></td>
-                    <td>Physics</td>
-                    <td>Mathematics</td>
-                    <td>Chemistry</td>
-                    <td><b>BREAK</b></td>
+                    <th scope="row"><strong>THURSDAY</strong></th>
+                    <td><strong>Physics</strong></td>
+                    <td><strong>Further Maths</strong></td>
+                    <td><strong>English Language</strong></td>
+                    <td><strong>Mathematics</strong></td>
+                    <td><strong>Economics</strong></td>
+                    <td><strong>Computer Studies</strong></td>
+                    <td><strong>Biology</strong></td>
                 </tr>
-            </table>
-
-        <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSc5wk3wsKn-Pcdz9rK-dV_JZ3rrNm54_Mk9X5zAjzJPyemOHw/viewform?embedded=true" width="700" height="520" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe>
-        </center>
-    </body>
+                <tr>
+                    <th scope="row"><strong>FRIDAY</strong></th>
+                    <td><strong>Chemistry</strong></td>
+                    <td><strong>Mathematics</strong></td>
+                    <td><strong>English Language</strong></td>
+                    <td><strong>Geography</strong></td>
+                    <td><strong>Agricultural Science</strong></td>
+                    <td colspan="2"><strong>Jumat / General Assembly</strong></td>
+                </tr>
+            </tbody>
+            <tfoot align="center">
+                <tr>
+                    <th scope="row"><strong>NOTE</strong></th>
+                    <td colspan="8"><strong>Morning Assembly holds daily from 7:45 AM to 8:00 AM</strong></td>
+                </tr>
+            </tfoot>
+        </table>
+        <section>
+    <h2>Student Club &amp; Subject Registration</h2>
+    <form action="#" method="post">
+        <p>
+            <label for="student-name"><strong>Full Name:</strong></label><br>
+            <input type="text" id="student-name" name="student_name" required>
+        </p>
+        <p>
+            <label for="student-class"><strong>Class:</strong></label><br>
+            <select id="student-class" name="student_class">
+                <option value="ss1">SS 1</option>
+                <option value="ss2">SS 2</option>
+                <option value="ss3">SS 3</option>
+            </select>
+        </p>
+        <p>
+            <label for="study-subject"><strong>Study Subject:</strong></label><br>
+            <select id="study-subject" name="study_subject" required>
+                <option value="">-- Select a Subject --</option>
+                <option value="mathematics">Mathematics</option>
+                <option value="english">English Language</option>
+                <option value="physics">Physics</option>
+                <option value="chemistry">Chemistry</option>
+                <option value="biology">Biology</option>
+                <option value="economics">Economics</option>
+                <option value="computer_studies">Computer Studies</option>
+            </select>
+        </p>
+        <p>
+            <button type="submit">Submit Registration</button>
+        </p>
+    </form>
+</section>
+    </main>
+</body>
 </html>
